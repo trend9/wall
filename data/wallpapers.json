@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1795908451",
+    "category": "cyberpunk",
+    "category_name_en": "Cyberpunk",
+    "category_name_ja": "サイバーパンク",
+    "title_en": "Neon Dreams in the Rain",
+    "title_ja": "雨の路地裏、ピンクとシアンのネオン",
+    "description_en": "Explore a futuristic cyberpunk alleyway bathed in vibrant pink and cyan neon, evoking the gritty atmosphere of a wet city street.",
+    "description_ja": "未来都市の雨の路地裏に、ピンクとシアンのネオンが光り、その独特な雰囲気を体感してみましょう。",
+    "prompt": "[Colab Stable Diffusion] A hyperrealistic 8k cinematic masterpiece rendered in Unreal Engine 5, featuring a gritty cyberpunk alleyway illuminated by vibrant pink and cyan neon signs, volumetric fog swirling around the wet cobblestones, dramatic contrast with dark shadows, and a moody atmosphere. This image should be highly detailed, with realistic textures and volumetric effects. Use tags like 'masterpiece, 8k, highly detailed, cinematic, unreal engine 5, cyberpunk, neon, rain, fog', for optimal results., masterpiece, highly detailed, atmosphere: dramatic glow, seed: 7312322",
+    "filename": "wallpaper_1795908451.jpg",
+    "date": "2026-11-28 23:28:44",
+    "timestamp": 1795908451,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1795878690",
     "category": "abstract",
     "category_name_en": "Abstract",
