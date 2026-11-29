@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1795931837",
+    "category": "nature",
+    "category_name_en": "Nature",
+    "category_name_ja": "自然",
+    "title_en": "Bioluminescent Waterfall in Magic Jungle",
+    "title_ja": "魔法の夜のジャングルの奥深い滝",
+    "description_en": "A magical waterfall shimmers with bioluminescence in a lush, night jungle, capturing the ethereal beauty of a hidden world. Experience the wonder of this mystical scene.",
+    "description_ja": "魔法の夜のジャングルの奥深くにある、見事な発光するバイオルミネッセンスの滝。幻想的な美しさが漂う神秘的な世界を体感する。",
+    "prompt": "[Colab Stable Diffusion] A masterpiece, 8k, highly detailed, cinematic, 8k, 4k, 8K, ethereal, magical realism,  bioluminescent waterfall, glowing, deep inside a magical night jungle, vibrant colors, soft lighting, natural light, bokeh, cinematic depth of field, lush vegetation, mystical atmosphere, masterpiece, highly detailed, atmosphere: ethereal soft light, seed: 1221557",
+    "filename": "wallpaper_1795931837.jpg",
+    "date": "2026-11-29 05:58:30",
+    "timestamp": 1795931837,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1795908451",
     "category": "cyberpunk",
     "category_name_en": "Cyberpunk",
