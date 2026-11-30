@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796076152",
+    "category": "abstract",
+    "category_name_en": "Abstract",
+    "category_name_ja": "抽象画",
+    "title_en": "Dynamic Collage: Textures & Movement",
+    "title_ja": "動的なコラージュ：テクスチャと動き",
+    "description_en": "This abstract wallpaper features a dynamic collage of torn textures, colorful brush strokes, and metallic gold paint splatters, creating a visually stimulating and evocative experience.",
+    "description_ja": "この抽象的な壁紙は、破れたテクスチャ、カラフルなブラシストローク、そして金属的なゴールドペイントの飛沫が組み合わさって、視覚的に刺激的で印象的な体験を創出します。",
+    "prompt": "[Colab Stable Diffusion] A dynamic collage of torn textures, colorful brush strokes, and metallic gold paint splatters on a textured canvas, rendered in a fine art aesthetic with fluid movement. Soft lighting casts a warm glow on the artwork, creating a captivating atmosphere. High quality 8k image, highly detailed, cinematic, masterpiece, trending., masterpiece, highly detailed, atmosphere: ethereal soft light, seed: 1380934",
+    "filename": "wallpaper_1796076152.jpg",
+    "date": "2026-11-30 22:03:43",
+    "timestamp": 1796076152,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796020539",
     "category": "space",
     "category_name_en": "Space",
