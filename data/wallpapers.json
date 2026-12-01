@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796136021",
+    "category": "cyberpunk",
+    "category_name_en": "Cyberpunk",
+    "category_name_ja": "サイバーパンク",
+    "title_en": "Cyberpunk Night Market",
+    "title_ja": "サイバーパンクの夜市",
+    "description_en": "Experience the neon-lit hustle of a cyberpunk street market, with bustling stalls and robotic vendors, in a vibrant and atmospheric scene.",
+    "description_ja": "サイバーパンクの夜市を体感。光る屋台とロボットの売り手による活気あふれる風景は、鮮やかな雰囲気で表現されています。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, 8k, cinematic, masterpiece 8k, octane render, Stable Diffusion image of a cyberpunk night market.  The scene is filled with glowing street food stalls, neon lights, wet reflections, and bustling robotic vendors. The atmosphere is vibrant, chaotic, and futuristic, with a moody synthwave aesthetic.  Lighting should be dramatic, with chiaroscuro and use of neon and neon-glow to emphasize the futuristic elements.  The overall mood is high energy and excitement, with a sense of mystery and wonder., masterpiece, highly detailed, atmosphere: dramatic glow, seed: 4052694",
+    "filename": "wallpaper_1796136021.jpg",
+    "date": "2026-12-01 14:41:34",
+    "timestamp": 1796136021,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796076152",
     "category": "abstract",
     "category_name_en": "Abstract",
