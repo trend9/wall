@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796317499",
+    "category": "anime",
+    "category_name_en": "Anime",
+    "category_name_ja": "アニメ",
+    "title_en": "Cityscape of Tomorrow",
+    "title_ja": "未来都市",
+    "description_en": "Explore a futuristic anime city with clean modern streets, lush greenery, and high-tech monorails.  Experience the ethereal beauty of this urban oasis.",
+    "description_ja": "未来都市の風景。清潔でモダンな通り、緑の樹木、ハイテクなモノレールがある。未来の都市を体験し、エtherealな美しさを体感する。",
+    "prompt": "[Colab Stable Diffusion] A masterpiece, 8k, highly detailed, cinematic, 3D render of a futuristic anime city. Clean modern streets lined with green foliage, a high-tech monorail soaring through the sky, vibrant colors, ethereal atmosphere with lens flare, soft wind blowing,  natural sky details, cinematic lighting, 8k resolution, masterpiece, highly detailed, atmosphere: ethereal soft light, seed: 2001582",
+    "filename": "wallpaper_1796317499.jpg",
+    "date": "2026-12-03 17:06:10",
+    "timestamp": 1796317499,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796216211",
     "category": "nature",
     "category_name_en": "Nature",
