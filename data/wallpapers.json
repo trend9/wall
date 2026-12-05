@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796438932",
+    "category": "abstract",
+    "category_name_en": "Abstract",
+    "category_name_ja": "抽象画",
+    "title_en": "Golden Ink Flow",
+    "title_ja": "液体ゴールドと深海青インクの流体",
+    "description_en": "Experience a mesmerizing blend of liquid gold and deep blue ink, flowing with captivating glitter details. This vibrant abstract wallpaper captures the essence of dynamic movement and fluid elegance.",
+    "description_ja": "金色と深海青のインクが、輝くラメで織りなす、魅惑的な流れを体感ください。鮮やかな抽象画は、動きの美しさとエレガントさを表現しています。",
+    "prompt": "[Colab Stable Diffusion] A masterpiece, 8k highly detailed 3D digital render of liquid gold and deep blue ink blending together with glitter details in a modern abstract art style. Vivid lighting, cinematic atmosphere, high fidelity textures. #8k #highlydetailed #cinematic #abstract #modernart #golden #blue #ink #wallpaper, masterpiece, highly detailed, atmosphere: ethereal soft light, seed: 1998486",
+    "filename": "wallpaper_1796438932.jpg",
+    "date": "2026-12-05 02:49:50",
+    "timestamp": 1796438932,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796415967",
     "category": "space",
     "category_name_en": "Space",
