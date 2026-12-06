@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796556584",
+    "category": "minimalist",
+    "category_name_en": "Minimalist",
+    "category_name_ja": "ミニマリスト",
+    "title_en": "Solitary Pier to Misty Lake",
+    "title_ja": "一連の桟橋と霧深い湖",
+    "description_en": "This minimalist artwork features a solitary wooden pier leading into a vast, calm, misty white lake. The serene and simplistic beauty of the scene evokes a sense of peace and tranquility.",
+    "description_ja": "このミニマリストな作品は、広大な穏やかな霧深い白い湖へと続く一連の桟橋を表現しています。静寂さとシンプルさを表現した美しい風景は、平和と静けさの感覚を呼び起こします。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, cinematic 8k masterpiece of a solitary wooden pier leading into a vast, misty white lake. The scene is rendered in a muted pastel color palette with soft shadows, with a nordic style minimalism aesthetic. The lighting is soft and ethereal, enhancing the serene atmosphere. Focus on the intricate details of the pier and the serene water surface., masterpiece, highly detailed, atmosphere: dramatic glow, seed: 7872798",
+    "filename": "wallpaper_1796556584.jpg",
+    "date": "2026-12-06 11:30:59",
+    "timestamp": 1796556584,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796522896",
     "category": "anime",
     "category_name_en": "Anime",
