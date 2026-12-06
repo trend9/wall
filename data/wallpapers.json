@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796587078",
+    "category": "space",
+    "category_name_en": "Space",
+    "category_name_ja": "宇宙",
+    "title_en": "Futuristic Station Glimpses Earth",
+    "title_ja": "未来的な宇宙ステーションが地球を眺める",
+    "description_en": "Gaze upon a futuristic space station orbiting a breathtaking Earth-like planet, with its vibrant, lush landscape and a hint of the vast, dark unknown.  This stunning art piece captures the beauty and mystery of space travel.",
+    "description_ja": "壮大な宇宙ステーションが美しい地球のような惑星を周回している様子を捉えた作品。鮮やかな緑と青色の風景と宇宙の広大さを暗示する神秘的な雰囲気で描かれており、この作品は宇宙旅行の美しさと謎を表現しています。",
+    "prompt": "[Colab Stable Diffusion] Masterpiece, 8k, highly detailed, cinematic render, a futuristic space station orbiting a beautiful green and blue earth-like planet, Unreal Engine 5, deep contrast, cosmic dust, interstellar space, neon lights, dramatic lighting, atmospheric perspective, hyper-realistic, realistic, dreamlike, surreal, masterpiece, highly detailed, atmosphere: dramatic glow, seed: 5446551",
+    "filename": "wallpaper_1796587078.jpg",
+    "date": "2026-12-06 19:59:11",
+    "timestamp": 1796587078,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796556584",
     "category": "minimalist",
     "category_name_en": "Minimalist",
