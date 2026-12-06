@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796522896",
+    "category": "anime",
+    "category_name_en": "Anime",
+    "category_name_ja": "アニメ",
+    "title_en": "Neo-City Dreams",
+    "title_ja": "未来都市の夢",
+    "description_en": "Experience a vibrant, futuristic anime city, blending clean lines and lush green foliage with advanced technology, in this captivating wallpaper.  The nostalgic atmosphere and warm lighting will transport you.",
+    "description_ja": "未来都市の美しい風景を体験。清潔でモダンな街路は緑豊かな木々とハイテクなモノレールが特徴。懐かしさを感じさせる雰囲気と暖色の照明で、この壁紙はあなたを魅了します。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, hand-drawn, anime-style illustration of a futuristic city in the style of Studio Ghibli, with clean modern streets lined with lush green foliage, and high-tech monorail trains traversing through the sky. The city has a warm and nostalgic atmosphere with beautiful lighting, and a cinematic quality. This artwork should be in 8k resolution, a masterpiece with a highly detailed style, and be perfect for use as a desktop wallpaper., masterpiece, highly detailed, atmosphere: neon reflections, seed: 5501699",
+    "filename": "wallpaper_1796522896.jpg",
+    "date": "2026-12-06 02:09:17",
+    "timestamp": 1796522896,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796500778",
     "category": "nature",
     "category_name_en": "Nature",
