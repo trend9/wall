@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796647705",
+    "category": "cyberpunk",
+    "category_name_en": "Cyberpunk",
+    "category_name_ja": "サイバーパンク",
+    "title_en": "Cyberpunk Train Through Neon Canyon",
+    "title_ja": "サイバーパンクの都市の谷間を走る未来の列車",
+    "description_en": "Experience the electrifying speed and gritty reality of a futuristic cyberpunk city, where neon lights paint the canyons and a speeding train cuts through the shadows. This masterpiece captures the thrill and danger of this neon-soaked world.",
+    "description_ja": "ネオンで彩られたサイバーパンクの都市の谷間を走る未来的な列車。この作品は、高速で、そして gritty な現実を表現し、サイバーパンクの世界の魅力が満載です。",
+    "prompt": "[Colab Stable Diffusion] A hyperrealistic image of a futuristic train speeding through a neon-lit cyberpunk city canyon, rendered in the style of Cyberpunk 2077 and Blade Runner, with volumetric fog, dramatic contrast, and an unreal engine 5 render. The image should be of cinematic quality, showcasing the intricate details, vibrant neon lights, and the dark shadows cast by the train. Tags: masterpiece, 8k, highly detailed, cinematic, unreal engine 5, cyberpunk 2077, blade runner, volumetric fog, dramatic contrast, neon lights, dark shadows, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 9116613",
+    "filename": "wallpaper_1796647705.jpg",
+    "date": "2026-12-07 12:49:06",
+    "timestamp": 1796647705,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796609976",
     "category": "abstract",
     "category_name_en": "Abstract",
