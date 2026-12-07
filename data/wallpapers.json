@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796609976",
+    "category": "abstract",
+    "category_name_en": "Abstract",
+    "category_name_ja": "抽象画",
+    "title_en": "Torn Textures & Vibrant Colors",
+    "title_ja": "破れたテクスチャと鮮やかな色彩",
+    "description_en": "Experience a dynamic collage of torn textures, vibrant color palettes, and metallic gold paint splatters. This wallpaper evokes a sense of energy and vibrancy.",
+    "description_ja": "鮮やかな色合いのコラージュで、破れたテクスチャとエネルギーを感じさせる風景を体験する。",
+    "prompt": "[Colab Stable Diffusion] A dynamic collage of torn textures, colorful brush strokes, and metallic gold paint splatters in a modern abstract art style. High fidelity textures, 3D digital render, cinematic lighting, vibrant color palette, 8k resolution. Masterpiece, 8k, highly detailed, cinematic, masterpiece, highly detailed, atmosphere: neon reflections, seed: 8443561",
+    "filename": "wallpaper_1796609976.jpg",
+    "date": "2026-12-07 02:20:21",
+    "timestamp": 1796609976,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796587078",
     "category": "space",
     "category_name_en": "Space",
