@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796702550",
+    "category": "nature",
+    "category_name_en": "Nature",
+    "category_name_ja": "自然",
+    "title_en": "Cherry Blossom Path in Spring's Embrace",
+    "title_ja": "春の風が優しく花びらを舞い続ける、満開の静かな桜並木",
+    "description_en": "Immerse yourself in the tranquil beauty of a cherry blossom path blooming in full splendor. This ethereal scene captures the magic of spring with a peaceful and mesmerizing atmosphere.",
+    "description_ja": "春の風を感じながら、満開の桜並木が静かに映る、美しい風景を堪能。幻想的な雰囲気で、春の美しさを存分に表現した作品である。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, cinematic 8k masterpiece, 3D rendered, of a peaceful cherry blossom path in full bloom, with petals gently floating in the spring breeze. The scene is bathed in soft, ethereal light with a mystical atmosphere, capturing the beauty of nature in magical realism style. Focus on vibrant, realistic colors and vivid details., masterpiece, highly detailed, atmosphere: dramatic glow, seed: 8686639",
+    "filename": "wallpaper_1796702550.jpg",
+    "date": "2026-12-08 04:03:40",
+    "timestamp": 1796702550,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796647705",
     "category": "cyberpunk",
     "category_name_en": "Cyberpunk",
