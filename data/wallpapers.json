@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796752073",
+    "category": "anime",
+    "category_name_en": "Anime",
+    "category_name_ja": "アニメ",
+    "title_en": "Neon Metropolis Dreamscape",
+    "title_ja": "未来都市の夢",
+    "description_en": "Explore a futuristic anime city with vibrant neon lights, lush green foliage, and gleaming high-tech monorails. This detailed illustration exudes a nostalgic yet hopeful atmosphere.",
+    "description_ja": "未来都市の夢のような景色に、鮮やかなネオンと緑の葉が織りなす、煌びやかなモノレールが特徴のアニメーションスタイルのイラストが描かれています。懐かしさと希望の雰囲気を感じられる作品です。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, 8k masterpiece Stable Diffusion image of a futuristic anime city with clean, modern streets and vibrant neon lights. Lush green foliage and gleaming high-tech monorails create a stunning contrast against the backdrop of a clear night sky. The art style is inspired by Studio Ghibli, with a hand-drawn anime aesthetic, warm colors, beautiful lighting, and a nostalgic feel. Tags: cinematic, highly detailed, masterpiece, 8k, 4k, anime, studio ghibli, nostalgic, beautiful lighting., masterpiece, highly detailed, atmosphere: dramatic glow, seed: 5520952",
+    "filename": "wallpaper_1796752073.jpg",
+    "date": "2026-12-08 17:48:40",
+    "timestamp": 1796752073,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796702550",
     "category": "nature",
     "category_name_en": "Nature",
