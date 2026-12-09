@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796786450",
+    "category": "minimalist",
+    "category_name_en": "Minimalist",
+    "category_name_ja": "ミニマリスト",
+    "title_en": "Minimalist Sun and Dunes",
+    "title_ja": "太陽と砂丘のミニマル抽象デザイン",
+    "description_en": "This minimalist wallpaper features a serene sun and dunes composition in warm pastel tones, creating a calming and elegant ambiance.",
+    "description_ja": "このミニマルなデザインは、暖かみのあるパステルカラーで、太陽と砂丘の抽象的な構図を表現しています。穏やかな雰囲気と洗練された美しさを演出しています。",
+    "prompt": "[Colab Stable Diffusion] A minimalist abstract geometric composition of a sun and dunes, using warm pastel colors.  Feature clean and elegant lines, subtle textures, and a cinematic lighting. High-quality 8k resolution, masterpiece, highly detailed, cinematic, vibrant, 8k, 4k, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 7200520",
+    "filename": "wallpaper_1796786450.jpg",
+    "date": "2026-12-09 03:21:44",
+    "timestamp": 1796786450,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796752073",
     "category": "anime",
     "category_name_en": "Anime",
