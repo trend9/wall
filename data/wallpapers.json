@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796846775",
+    "category": "space",
+    "category_name_en": "Space",
+    "category_name_ja": "宇宙",
+    "title_en": "Cosmic Nebula Splendor",
+    "title_ja": "宇宙星雲の美しさ",
+    "description_en": "Witness the breathtaking cosmic beauty of a vibrant nebula with pulsating violet, blue, and gold dust clouds, where new stars ignite. Experience the wonder of the cosmos with our mesmerizing artwork.",
+    "description_ja": "鮮やかなバイオレット、ブルー、ゴールドの宇宙塵の雲が星を形成する壮大な宇宙星雲を表現した、美しい画像です。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, cinematic, masterpiece 8k Stable Diffusion image of a stunning cosmic nebula with vibrant violet, blue, and gold dust clouds, forming pulsating stars. The nebula is rendered in Unreal Engine 5 with deep contrast and unrealistically high detail. The nebula should be glowing with an ethereal glow. Art style: sci-fi concept art, interstellar space, cosmic dust, deep contrast, unreal engine 5 render, hyper-detailed., masterpiece, highly detailed, atmosphere: ethereal soft light, seed: 6327712",
+    "filename": "wallpaper_1796846775.jpg",
+    "date": "2026-12-09 20:07:28",
+    "timestamp": 1796846775,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796786450",
     "category": "minimalist",
     "category_name_en": "Minimalist",
