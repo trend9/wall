@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797029920",
+    "category": "nature",
+    "category_name_en": "Nature",
+    "category_name_ja": "自然",
+    "title_en": "Majestic Peak Reflections",
+    "title_ja": "雄大な雪頂の湖",
+    "description_en": "Experience the awe-inspiring beauty of majestic snow-capped mountains reflected perfectly in a serene alpine lake. This ethereal landscape captures a magical realism with vivid colors and a cinematic depth of field.",
+    "description_ja": "雄大な雪頂の湖に、完璧に映り込む山々が、幻想的な美しさで描かれています。この風景は、魔法的な現実主義と、鮮やかな色彩、映画的な奥行きで、魅力的な空間を作り出しています。",
+    "prompt": "[Colab Stable Diffusion] A masterpiece, 8k highly detailed, cinematic, 8k, 8k ultra realism, 4k, 3d render, magical realism, ethereal atmosphere, pristine alpine lake with snow-capped mountains reflecting perfectly, vibrant colors, soft lighting, deep shadows, low-key lighting, cinematic depth of field, trending art, 8k ultra photorealistic, photorealistic, trending art, trending on artstation, stunning, breathtaking, awe-inspiring, captivating., masterpiece, highly detailed, atmosphere: dramatic glow, seed: 3859191",
+    "filename": "wallpaper_1797029920.jpg",
+    "date": "2026-12-11 22:59:20",
+    "timestamp": 1797029920,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796966780",
     "category": "cyberpunk",
     "category_name_en": "Cyberpunk",
