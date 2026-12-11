@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1796966780",
+    "category": "cyberpunk",
+    "category_name_en": "Cyberpunk",
+    "category_name_ja": "サイバーパンク",
+    "title_en": "Cyberpunk Night Market",
+    "title_ja": "サイバーパンクの夜市",
+    "description_en": "Witness the vibrant hustle of a cyberpunk night market, bustling with neon-lit food stalls and robotic sellers. This detailed image captures the gritty, neon-drenched atmosphere of a digital dystopia.",
+    "description_ja": " neón で輝き、ロボットの売買が活発なサイバーパンクの夜市を目にすると。この詳細な画像には、デジタル世界の不条理な雰囲気を表現しています。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed 8k masterpiece in the style of Cyberpunk 2077, with volumetric fog and dramatic contrast, featuring a bustling cyberpunk night market with glowing street food stalls and robotic sellers. Rendered in Unreal Engine 5, the image should be cinematic with neon-drenched colors and realistic textures. Keywords: cyberpunk 2077, blade runner, realistic, volumetric fog, neon, dramatic, night market, street food, robotic sellers, masterpiece, 8k, highly detailed, cinematic, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 3340852",
+    "filename": "wallpaper_1796966780.jpg",
+    "date": "2026-12-11 05:27:20",
+    "timestamp": 1796966780,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1796894110",
     "category": "abstract",
     "category_name_en": "Abstract",
