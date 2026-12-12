@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797083725",
+    "category": "anime",
+    "category_name_en": "Anime",
+    "category_name_ja": "アニメ",
+    "title_en": "Sakura Shrine at Twilight",
+    "title_ja": "満開の桜の木の下にある神社",
+    "description_en": "Witness the beauty of an anime shrine nestled under a majestic ancient sakura tree, bathed in the warm glow of twilight. Experience the ethereal atmosphere of a dreamlike setting.",
+    "description_ja": "アニメ風の神社が満開の巨大な桜の木の下に、夕暮れの光で美しく佇む。夢のようだ、幻想的な雰囲気を味わうことができる。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, cinematic 8k image of an anime shrine entrance, located beneath a massive, ancient cherry blossom tree in full bloom, at twilight. Use Makoto Shinkai style, with gorgeous sky details, lens flare, vivid color grading, and ethereal atmosphere. The wind blowing through the scene creates movement and emphasizes the beauty. This artwork must be a masterpiece, highly detailed, and 8k resolution. Use trending art styles like vaporwave, art deco, and retro., masterpiece, highly detailed, atmosphere: ethereal soft light, seed: 5238667",
+    "filename": "wallpaper_1797083725.jpg",
+    "date": "2026-12-12 13:56:24",
+    "timestamp": 1797083725,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797029920",
     "category": "nature",
     "category_name_en": "Nature",
