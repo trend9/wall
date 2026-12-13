@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797141150",
+    "category": "minimalist",
+    "category_name_en": "Minimalist",
+    "category_name_ja": "ミニマリスト",
+    "title_en": "Minimalist Concrete Wall, Palm Shadows",
+    "title_ja": "クリーンなコンクリート壁に、ヤシの影",
+    "description_en": "Experience serene beauty with a clean concrete wall bathed in the warm, soft shadows of palm leaves. A minimalist masterpiece for a tranquil digital space.",
+    "description_ja": "静謐な空間を彩る、クリーンなコンクリート壁にヤシの葉の影が優しく溶け込む。シンプルながらも、奥深い美しさを表現した、ミニマリストの傑作。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed photograph of a clean concrete wall with elegant shadows of palm leaves cast by the afternoon sun. Rendered in a minimalist Nordic style with muted pastel colors, soft shadows, and a serene atmosphere. 8k, cinematic, masterpiece, high-quality, highly detailed, masterpiece, highly detailed, atmosphere: dramatic glow, seed: 3885673",
+    "filename": "wallpaper_1797141150.jpg",
+    "date": "2026-12-13 05:53:08",
+    "timestamp": 1797141150,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797083725",
     "category": "anime",
     "category_name_en": "Anime",
