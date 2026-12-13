@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797195653",
+    "category": "space",
+    "category_name_en": "Space",
+    "category_name_ja": "宇宙",
+    "title_en": "Cosmic Spiral Galaxy",
+    "title_ja": "巨大渦巻銀河",
+    "description_en": "This stunning wallpaper showcases a massive spiral galaxy teeming with millions of stars, radiating with cosmic energy. Immerse yourself in the awe-inspiring beauty of space.",
+    "description_ja": "この壁紙は、数百万個の星が輝き、宇宙の広大さを表現する巨大な渦巻銀河を表現しています。宇宙の美しさを体験してください。",
+    "prompt": "[Colab Stable Diffusion] A hyper-detailed, cinematic 8k masterpiece of a massive spiral galaxy in interstellar space. The galaxy should be glowing with millions of stars, casting vibrant light against a backdrop of deep black space. Utilize unreal engine 5 render techniques, emphasize cosmic dust, create a mesmerizing interstellar atmosphere with swirling nebulas and vibrant nebulae. High contrast with a focus on realism and detail. #masterpiece #8k #highlydetailed #cinematic #realistic #space, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 9237480",
+    "filename": "wallpaper_1797195653.jpg",
+    "date": "2026-12-13 21:01:34",
+    "timestamp": 1797195653,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797141150",
     "category": "minimalist",
     "category_name_en": "Minimalist",
