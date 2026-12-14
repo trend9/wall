@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797240547",
+    "category": "abstract",
+    "category_name_en": "Abstract",
+    "category_name_ja": "抽象画",
+    "title_en": "Dynamic Collage of Textures & Motion",
+    "title_ja": "動的なコラージュ",
+    "description_en": "Experience a vibrant tapestry of torn textures, playful brush strokes, and metallic paint splatters, all rendered in a dynamic collage format. This art piece exudes a sense of fluid movement and captivating artistry.",
+    "description_ja": "鮮やかなテクスチャと動きを表現したコラージュ作品。遊び心のあるブラシストロークと金属的なゴールドペイントの飛沫が、躍動感あふれるアート作品を生み出します。",
+    "prompt": "[Colab Stable Diffusion] A dynamic collage of torn textures, colorful brush strokes, and metallic gold paint splatters on a textured canvas, rendered in a fine art aesthetic. The artwork should have a fluid movement, organic shapes, and a cinematic lighting style. Use a high quality, 8k resolution for the final image. Tags: masterpiece, 8k, highly detailed, cinematic, art, abstract, collage, texture, dynamic, motion, fluid, vibrant, colorful, gold, metallic, brush, paint, canvas, art, abstract art, masterpiece, highly detailed, atmosphere: dramatic glow, seed: 7714320",
+    "filename": "wallpaper_1797240547.jpg",
+    "date": "2026-12-14 09:29:56",
+    "timestamp": 1797240547,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797195653",
     "category": "space",
     "category_name_en": "Space",
