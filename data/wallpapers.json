@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797439734",
+    "category": "anime",
+    "category_name_en": "Anime",
+    "category_name_ja": "アニメ",
+    "title_en": "Starry Night Glow Over Peaceful Hills",
+    "title_ja": "魔法の星空が立つ静かな田舎の丘",
+    "description_en": "This ethereal wallpaper features a magical starry night sky over a peaceful countryside hill, illuminated by a single glowing tree.  The artwork creates a serene and captivating ambiance.",
+    "description_ja": "静かな田舎の丘に魔法の星空が浮かぶ。そこに光る木は、穏やかな雰囲気をさらに高めている。まるで映画のような、美しい風景画です。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed Stable Diffusion image of a makoto shinkai-style painting depicting a peaceful countryside hill with a single glowing tree under a stunning starry night sky.  Features gorgeous sky details, lens flare, vivid color grading, and ethereal atmosphere.  The image should be highly detailed, cinematic, masterpiece, 8k, highly detailed, cinematic, 4k, HDR, realistic., masterpiece, highly detailed, atmosphere: dramatic glow, seed: 5726999",
+    "filename": "wallpaper_1797439734.jpg",
+    "date": "2026-12-16 16:49:37",
+    "timestamp": 1797439734,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797399667",
     "category": "nature",
     "category_name_en": "Nature",
