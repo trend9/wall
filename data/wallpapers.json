@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797399667",
+    "category": "nature",
+    "category_name_en": "Nature",
+    "category_name_ja": "自然",
+    "title_en": "Majestic Snow-Capped Mountains on a Crystal Lake",
+    "title_ja": "澄み切った高山湖に完璧に映り込む、雄大な雪を頂いた山々",
+    "description_en": "This mesmerizing wallpaper captures the grandeur of majestic snow-capped mountain peaks reflecting perfectly in a crystal-clear alpine lake, evoking a sense of serenity and wonder. The ethereal atmosphere and vivid colors create a truly magical experience.",
+    "description_ja": "この幻想的な壁紙は、雪に覆われた雄大な山々が、澄み切った高山湖に完璧に映り込む様子を表現しています。静寂と神秘感が漂い、見る者を魅了します。",
+    "prompt": "[Colab Stable Diffusion] A masterpiece, 8k, highly detailed, cinematic, photorealistic, 8k, ultra-detailed, ethereal, magical realism,  subject: majestic snow-capped mountains reflected in a crystal-clear alpine lake, location: pristine alpine lake surrounded by snow-capped peaks, lighting: soft golden sunlight, atmosphere: serene, dreamy,  tags: #nature, #fantasy, #mountain, #waterfall, #artwork, #wallpaper, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 2468487",
+    "filename": "wallpaper_1797399667.jpg",
+    "date": "2026-12-16 05:42:06",
+    "timestamp": 1797399667,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797327478",
     "category": "cyberpunk",
     "category_name_en": "Cyberpunk",
