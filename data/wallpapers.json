@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797536060",
+    "category": "cyberpunk",
+    "category_name_en": "Cyberpunk",
+    "category_name_ja": "サイバーパンク",
+    "title_en": "Neon Dreams on the Urban Grid",
+    "title_ja": "街のグリッドに輝く夜",
+    "description_en": "Experience the vibrant energy of a bustling cyberpunk street market, filled with glowing street food stalls and robotic sellers. Immerse yourself in the electrifying atmosphere of a futuristic city.",
+    "description_ja": "都会のグリッドに輝く夜市を体験。光るストリートフードの屋台とロボットの売り手によって、活気あふれるcyberspaceの世界を体感しましょう。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed Stable Diffusion image of a cyberpunk street market scene, with a futuristic synthwave aesthetic, neon glow, wet reflections, cinematic lighting, and an 8k resolution. The scene should feature glowing street food stalls with robotic sellers, emphasizing the urban grid and vibrant nightlife, rendered in a masterpiece style. Tags: masterpiece, 8k, highly detailed, cinematic, neon, synthwave, wet reflections, urban, cyberpunk, street market, futuristic, robots, glowing, urban grid, vibrant nightlife., masterpiece, highly detailed, atmosphere: ethereal soft light, seed: 7687834",
+    "filename": "wallpaper_1797536060.jpg",
+    "date": "2026-12-17 19:35:18",
+    "timestamp": 1797536060,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797510700",
     "category": "abstract",
     "category_name_en": "Abstract",
