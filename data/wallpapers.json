@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797510700",
+    "category": "abstract",
+    "category_name_en": "Abstract",
+    "category_name_ja": "抽象画",
+    "title_en": "Liquid Gold & Ink Fusion",
+    "title_ja": "ゴールドとインクの融合",
+    "description_en": "This abstract wallpaper depicts a mesmerizing blend of liquid gold and deep blue ink, with shimmering glitter details, creating a fluid dynamic movement across a textured canvas. Immerse yourself in a mesmerizing visual masterpiece.",
+    "description_ja": "この抽象的な壁紙は、液体ゴールドと深緑のインクが混ざり合う、光沢のあるキラキラの装飾がついた、動きの激しい流れを表現しています。  この壁紙は、質感のあるキャンバス上に、魅惑的なビジョンを表現した傑作です。",
+    "prompt": "[Colab Stable Diffusion] A fluid art piece in the style of fine art, a textured canvas with organic shapes and a dynamic, flowing movement of liquid gold and deep blue ink.  Include a touch of glitter and vibrant colors. The focus is on the flow of the liquid, and the blend is seamless and elegant. Lighting should be soft, with a cinematic effect. 8k, masterpiece, highly detailed, cinematic, vibrant colors, glitter, texture, organic shapes., masterpiece, highly detailed, atmosphere: neon reflections, seed: 1547042",
+    "filename": "wallpaper_1797510700.jpg",
+    "date": "2026-12-17 12:32:39",
+    "timestamp": 1797510700,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797483247",
     "category": "space",
     "category_name_en": "Space",
