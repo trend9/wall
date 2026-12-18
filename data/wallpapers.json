@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797553016",
+    "category": "nature",
+    "category_name_en": "Nature",
+    "category_name_ja": "自然",
+    "title_en": "Majestic Mountain Peaks Reflecting Lake",
+    "title_ja": "雄大な雪頂山岳が映る澄み切った高山湖",
+    "description_en": "Witness the breathtaking splendor of snow-capped mountains reflecting perfectly in a crystal-clear alpine lake, inspiring a sense of awe and serenity.",
+    "description_ja": "澄み切った高山湖に、雄大な雪頂山岳が映り込む。静寂と壮大な美しさを感じられるでしょう。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed and realistic photograph of a majestic snow-capped mountain peak reflecting perfectly in a crystal-clear alpine lake. Soft, golden sunlight illuminates the scene, creating a cinematic atmosphere. Masterpiece, 8k, highly detailed, cinematic, National Geographic style, realistic, award-winning, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 4184416",
+    "filename": "wallpaper_1797553016.jpg",
+    "date": "2026-12-18 00:18:06",
+    "timestamp": 1797553016,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797536060",
     "category": "cyberpunk",
     "category_name_en": "Cyberpunk",
