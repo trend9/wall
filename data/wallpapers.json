@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797630122",
+    "category": "minimalist",
+    "category_name_en": "Minimalist",
+    "category_name_ja": "ミニマリスト",
+    "title_en": "Sunset Palm Shadows on Concrete",
+    "title_ja": "コンクリート壁に夕陽のヤシの葉の影",
+    "description_en": "Experience the serene beauty of a clean concrete wall bathed in the warm glow of afternoon sunlight. Elegant palm leaves cast stunning shadows that evoke a calming mood.",
+    "description_ja": "午後の太陽の光が、クリーンなコンクリート壁に映し出されたヤシの葉の影は、穏やかな雰囲気を醸し出します。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed 8k image of a clean concrete wall, bathed in the warm afternoon sunlight. The wall is minimalist and minimalist, with subtle textures. The shadows cast by elegant palm leaves are cast by the late afternoon sun, giving a cinematic look. Masterpiece, 8k, highly detailed, cinematic, artstation, trending on artstation, masterpiece, highly detailed, atmosphere: neon reflections, seed: 9192396",
+    "filename": "wallpaper_1797630122.jpg",
+    "date": "2026-12-18 21:42:46",
+    "timestamp": 1797630122,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797614987",
     "category": "anime",
     "category_name_en": "Anime",
