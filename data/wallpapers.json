@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797653237",
+    "category": "space",
+    "category_name_en": "Space",
+    "category_name_ja": "宇宙",
+    "title_en": "Cosmic Serenity",
+    "title_ja": "宇宙の静寂",
+    "description_en": "Experience the peaceful serenity of deep space as an astronaut floats amidst vibrant galaxies and swirling dust particles. This captivating image evokes a sense of wonder and awe at the vastness of the universe.",
+    "description_ja": "宇宙の広大さを表現する静寂の風景を描いた。宇宙飛行士が銀河や塵に囲まれ、深宇宙を漂う様子は、宇宙の神秘と壮大さを実感させます。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, cinematic, 8k, masterpiece Stable Diffusion image, of an astronaut peacefully floating in deep space, surrounded by distant galaxies, colorful dust, and cosmic nebulae, in the style of the Hubble telescope. Emphasize realistic lighting with soft, cinematic effects, showcasing the vastness and depth of the cosmos.  The image should be ultra-high resolution and have a photorealistic aesthetic., masterpiece, highly detailed, atmosphere: neon reflections, seed: 1254980",
+    "filename": "wallpaper_1797653237.jpg",
+    "date": "2026-12-19 04:08:29",
+    "timestamp": 1797653237,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797630122",
     "category": "minimalist",
     "category_name_en": "Minimalist",
