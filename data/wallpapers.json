@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797724008",
+    "category": "anime",
+    "category_name_en": "Anime",
+    "category_name_ja": "アニメ",
+    "title_en": "Summer Sky Anime Study",
+    "title_ja": "夏の空と書斎",
+    "description_en": "Immerse yourself in a cozy anime-style study room bathed in warm summer sunlight, featuring a picturesque window overlooking a fluffy cloud-strewn sky.  A perfect escape to a nostalgic and beautiful atmosphere.",
+    "description_ja": "アニメ風な書斎で、夏の空とふわふわした白い雲を見渡す窓がある。暖かい光が降り注ぐ、心地よい空間を堪能しましょう。",
+    "prompt": "[Colab Stable Diffusion] Highly detailed, 8k, cinematic, masterpiece Stable Diffusion illustration of a cozy anime-style study room with a window overlooking a summer sky filled with fluffy white clouds. The room has warm, inviting lighting, with soft hues of yellow and orange.  The scene is rendered in a Studio Ghibli aesthetic, with hand-drawn anime details and a nostalgic, heartwarming atmosphere.  Focus on the details of the window, bookshelves, and furniture with soft textures and delicate shadows., masterpiece, highly detailed, atmosphere: neon reflections, seed: 5549420",
+    "filename": "wallpaper_1797724008.jpg",
+    "date": "2026-12-19 23:47:29",
+    "timestamp": 1797724008,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797713911",
     "category": "nature",
     "category_name_en": "Nature",
