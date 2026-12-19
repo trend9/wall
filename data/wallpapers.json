@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797698373",
+    "category": "cyberpunk",
+    "category_name_en": "Cyberpunk",
+    "category_name_ja": "サイバーパンク",
+    "title_en": "Cyberpunk Metropolis Dusk",
+    "title_ja": "超高層ビル間の空飛ぶ車と巨大都市の夕暮れ",
+    "description_en": "Witness a sprawling cyberpunk metropolis bathed in the golden glow of dusk.  Soaring cars navigate the towering skyscrapers as vibrant light paints the sky.  This masterpiece captures the electrifying energy of a futuristic world.",
+    "description_ja": "夕暮れ時に超高層ビルの間を飛び交う空飛ぶ車と巨大な未来都市を眺めましょう。  煌めく夜空に、躍動する車たちは、都市の未来を映し出す、鮮やかな光を放ちます。この作品は、未来都市のエネルギーを表現した傑作です。",
+    "prompt": "[Colab Stable Diffusion] A hyper-realistic render of a vast cyberpunk metropolis at dusk, inspired by Cyberpunk 2077 and Blade Runner.  Showcase volumetric fog, dramatic contrast, and neon-drenched cityscape with flying cars.  The render should be highly detailed with sharp lines and textures, rendered in Unreal Engine 5, achieving a cinematic masterpiece.  Tags: masterpiece, 8k, highly detailed, cinematic, volumetric fog, dramatic lighting, neon lights, cyberpunk style, masterpiece, highly detailed, atmosphere: ethereal soft light, seed: 1292955",
+    "filename": "wallpaper_1797698373.jpg",
+    "date": "2026-12-19 16:40:16",
+    "timestamp": 1797698373,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797680271",
     "category": "abstract",
     "category_name_en": "Abstract",
