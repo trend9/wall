@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797713911",
+    "category": "nature",
+    "category_name_en": "Nature",
+    "category_name_ja": "自然",
+    "title_en": "Epic Sunset Over Calm Ocean",
+    "title_ja": "壮大な夕日、穏やかな海",
+    "description_en": "Experience the breathtaking beauty of an epic sunset over a calm ocean. The vibrant pink, purple, and orange clouds create a magical and ethereal atmosphere.",
+    "description_ja": "穏やかな海に沈む壮大な夕日。鮮やかなピンク、紫、オレンジ色の雲が美しい光景を作り出す。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed Stable Diffusion image of an epic sunset over a calm ocean. Vivid pink, purple, and orange clouds dominate the sky. The scene is rendered with a magical realism style, showcasing an ethereal atmosphere and cinematic depth of field. The image should have a masterpiece quality with 8k resolution. Use lighting to emphasize the sunset's beauty, with soft colors and warm hues. Include elements like a gentle wave in the ocean, a few birds flying in the distance and clear blue sky. Use the tags: masterpiece, 8k, highly detailed, cinematic, dramatic, ethereal, magical realism, vibrant colors., masterpiece, highly detailed, atmosphere: dramatic glow, seed: 9719682",
+    "filename": "wallpaper_1797713911.jpg",
+    "date": "2026-12-19 20:59:32",
+    "timestamp": 1797713911,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797698373",
     "category": "cyberpunk",
     "category_name_en": "Cyberpunk",
