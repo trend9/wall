@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797801089",
+    "category": "cyberpunk",
+    "category_name_en": "Cyberpunk",
+    "category_name_ja": "サイバーパンク",
+    "title_en": "Cyberpunk Night Market",
+    "title_ja": "サイバーパンクの夜市",
+    "description_en": "Explore a bustling cyberpunk street market teeming with glowing food stalls and futuristic robotic vendors, illuminated by neon lights and bathed in the ethereal glow of a rainy night.",
+    "description_ja": "光るストリートフードの屋台とロボットの売り手がいるサイバーパンクの夜市を探索。ネオンの光と雨の夜に浮かぶエtherealな光で、活気あふれる街を堪能しましょう。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed 8k masterpiece, Stable Diffusion, cinematic lighting, octane render, futuristic cyberpunk street market, glowing neon food stalls and robotic vendors, wet reflections on the streets, vibrant synthwave aesthetic, neon glow, 8k resolution, art by Beeple, trending on ArtStation, trending on Reddit, trending on Pinterest, trending on TikTok, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 668381",
+    "filename": "wallpaper_1797801089.jpg",
+    "date": "2026-12-20 21:12:11",
+    "timestamp": 1797801089,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797785863",
     "category": "abstract",
     "category_name_en": "Abstract",
