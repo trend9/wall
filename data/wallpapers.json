@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797785863",
+    "category": "abstract",
+    "category_name_en": "Abstract",
+    "category_name_ja": "抽象画",
+    "title_en": "Fluid Gold and Blue Ink Dance",
+    "title_ja": "金色と深みブルーのインクが踊る",
+    "description_en": "This mesmerizing abstract artwork depicts a captivating flow of golden liquid ink blending with deep blue ink, accented by sparkling glitter. The artwork evokes a feeling of depth and wonder.",
+    "description_ja": "この没入感のある抽象画は、金色と深みブルーのインクが溶け合う様子を描き、輝くキラキラの光が加えられた。この作品は、奥行きと神秘的な雰囲気をもたらしている。",
+    "prompt": "[Colab Stable Diffusion] A textured canvas, fine art aesthetics, hyperrealistic, highly detailed, cinematic 8k, masterpiece, golden liquid ink swirling with deep blue ink, glitter details, soft lighting, dramatic, ethereal, dreamlike atmosphere, cinematic depth, trending art, trending wallpaper, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 5730121",
+    "filename": "wallpaper_1797785863.jpg",
+    "date": "2026-12-20 16:58:27",
+    "timestamp": 1797785863,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797767101",
     "category": "space",
     "category_name_en": "Space",
