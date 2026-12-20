@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797767101",
+    "category": "space",
+    "category_name_en": "Space",
+    "category_name_ja": "宇宙",
+    "title_en": "Floating Astronaut in Deep Space",
+    "title_ja": "宇宙飛行士の静かな漂う",
+    "description_en": "Experience the awe-inspiring wonder of deep space as an astronaut floats peacefully amidst distant galaxies and cosmic dust, captured in a stunningly detailed and cinematic portrait.",
+    "description_ja": "深い宇宙を漂う宇宙飛行士の姿は、遠方の銀河とカラフルな塵に囲まれている静寂な世界を表現した、驚きの作品に仕上がっている。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, cinematic, Stable Diffusion artwork of an astronaut floating peacefully in deep space, surrounded by distant galaxies, colorful dust, and a nebula, inspired by Hubble telescope imagery. The astronaut's pose should be serene and contemplative, with a sense of awe and wonder. The artwork should utilize a masterful composition with epic scale and breathtaking detail. The lighting should be dramatic and realistic, highlighting the vast emptiness of space and the astronaut's isolation. Rendered in 8k, masterpiece quality, highly detailed, cinematic, photorealistic style., masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 2230302",
+    "filename": "wallpaper_1797767101.jpg",
+    "date": "2026-12-20 11:45:42",
+    "timestamp": 1797767101,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797738897",
     "category": "minimalist",
     "category_name_en": "Minimalist",
