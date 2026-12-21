@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797863218",
+    "category": "anime",
+    "category_name_en": "Anime",
+    "category_name_ja": "アニメ",
+    "title_en": "Neon City Dreamscape",
+    "title_ja": "未来都市の夢",
+    "description_en": "Experience a vibrant future cityscape with towering buildings, lush greenery, and a magical, futuristic skyline.  The vibrant color palette and ethereal atmosphere evoke a feeling of peacefulness and wonder.",
+    "description_ja": "未来都市の輝かしい風景を体験。高層ビル、緑豊かな自然、そして魔法の未来都市の空の風景を堪能しよう。鮮やかな色調とエtherealな雰囲気は、穏やかで神秘的な感覚をもたらします。",
+    "prompt": "[Colab Stable Diffusion] A meticulously detailed, makoto shinkai style anime cityscape with clean modern streets and towering buildings. Lush green foliage and vibrant neon lights illuminate the futuristic metropolis. The sky is ablaze with a dramatic lens flare and ethereal, ethereal sky details. High quality digital art, masterpiece, 8k, highly detailed, cinematic, vibrant color grading, ethereal, wind blowing., masterpiece, highly detailed, atmosphere: dramatic glow, seed: 2921503",
+    "filename": "wallpaper_1797863218.jpg",
+    "date": "2026-12-21 14:27:38",
+    "timestamp": 1797863218,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797826696",
     "category": "nature",
     "category_name_en": "Nature",
