@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797918465",
+    "category": "space",
+    "category_name_en": "Space",
+    "category_name_ja": "宇宙",
+    "title_en": "Cosmic Ringed Planet Rising",
+    "title_ja": "輪を持つ系外惑星の地平線",
+    "description_en": "Explore the barren landscapes of an alien moon and witness the breathtaking rise of a distant, ringed exoplanet. This image evokes the vastness of space and the mystery of the unknown.",
+    "description_ja": "無数の宇宙の荒れ果てた月面を舞台に、遠い輪を持つ系外惑星が地平線に昇る様子を描いています。この画像は、宇宙の広大さを表現し、未知の世界の神秘さを示しています。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed and realistic Stable Diffusion prompt, depicting a distant, ringed exoplanet rising over the horizon of a barren alien moon landscape. Rendered using Unreal Engine 5, this image showcases a captivating scene with cinematic lighting, deep contrast, and cosmic dust.  Style: sci-fi concept art, interstellar space, cosmic dust, deep contrast, unreal engine 5 render, hyper-detailed, masterpiece, 8k, highly detailed, cinematic., masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 8223508",
+    "filename": "wallpaper_1797918465.jpg",
+    "date": "2026-12-22 05:49:01",
+    "timestamp": 1797918465,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797891991",
     "category": "minimalist",
     "category_name_en": "Minimalist",
