@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797972348",
+    "category": "cyberpunk",
+    "category_name_en": "Cyberpunk",
+    "category_name_ja": "サイバーパンク",
+    "title_en": "Cyberpunk Hacker Den",
+    "title_ja": "サイバーパンクのハッカーの隠れ家",
+    "description_en": "Immerse yourself in the neon-drenched streets of a high-tech cyberpunk hacker den, with holographic screens displaying a flurry of digital activity. The atmosphere is charged with the thrill of illicit secrets and hidden agendas.",
+    "description_ja": "ネオンの街で、ハイテクサイバーパンクのハッカーの隠れ家を体験する。ホログラフィック画面はデジタル活動の活発さを映し出し、暗闇に秘められた秘密や裏切りが渦巻く緊張感を漂わせる。",
+    "prompt": "[Colab Stable Diffusion] A masterpiece, 8k, highly detailed, cinematic render of a cyberpunk hacker den with multiple glowing holographic screens displaying intricate digital data. The scene is drenched in neon light with volumetric fog and dramatic contrast, showcasing the gritty texture of the city streets in an unreal engine 5 environment. Focus on realistic lighting and shadows, with details in the hacker's tools and the surrounding environment., masterpiece, highly detailed, atmosphere: dramatic glow, seed: 4409952",
+    "filename": "wallpaper_1797972348.jpg",
+    "date": "2026-12-22 20:47:03",
+    "timestamp": 1797972348,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797946630",
     "category": "abstract",
     "category_name_en": "Abstract",
