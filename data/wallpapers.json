@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1797946630",
+    "category": "abstract",
+    "category_name_en": "Abstract",
+    "category_name_ja": "抽象画",
+    "title_en": "Retrowave Digital Grids",
+    "title_ja": "レトロウェーブデジタルグリッド",
+    "description_en": "Experience the electrifying blend of retro-wave digital grids and organic neon silk-like waves, creating a visually captivating and vibrant abstract artwork. This wallpaper evokes a sense of futuristic energy and dynamic movement.",
+    "description_ja": "レトロウェーブのデジタルグリッドと有機的なネオンシルクのような波が融合し、視覚的に洗練された抽象的なアート作品を体験しましょう。この壁紙は、未来的なエネルギーと動的な動きを表現し、気分を高めます。",
+    "prompt": "[Colab Stable Diffusion] A masterpiece, 8k, highly detailed, cinematic, 3D digital render, of a retro-wave digital grid with organic neon silk-like waves floating above it. Vibrant color palette, dynamic lighting, and atmospheric depth. Rendered in octane render. Focus on the interplay of geometric shapes and flowing, ethereal wave forms., masterpiece, highly detailed, atmosphere: neon reflections, seed: 2666068",
+    "filename": "wallpaper_1797946630.jpg",
+    "date": "2026-12-22 13:38:26",
+    "timestamp": 1797946630,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797918465",
     "category": "space",
     "category_name_en": "Space",
