@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798018818",
+    "category": "anime",
+    "category_name_en": "Anime",
+    "category_name_ja": "アニメ",
+    "title_en": "Summer Sky Study",
+    "title_ja": "夏の空と書斎",
+    "description_en": "This mesmerizing anime-style wallpaper features a cozy study room with a bright window, offering a panoramic view of a dreamy summer sky filled with fluffy clouds.  Enjoy a tranquil and evocative atmosphere.",
+    "description_ja": "この魅惑的なアニメ風の壁紙には、明るい窓を備えた居心地の良い書斎が描かれています。そして、夏の空にはふわふわした白い雲が浮かび、穏やかな空気を表現しています。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed 8k masterpiece Stable Diffusion image of a cozy anime-style study room with a large window overlooking a stunning summer sky filled with fluffy white clouds.  Use Makoto Shinkai style with gorgeous sky details, lens flare, vivid color grading, and ethereal lighting. Wind is blowing gently, creating a sense of peace and tranquility. High quality digital art, cinematic, masterpiece, highly detailed, 8k., masterpiece, highly detailed, atmosphere: neon reflections, seed: 8634823",
+    "filename": "wallpaper_1798018818.jpg",
+    "date": "2026-12-23 09:41:12",
+    "timestamp": 1798018818,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1797988021",
     "category": "nature",
     "category_name_en": "Nature",
