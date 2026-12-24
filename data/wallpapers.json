@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798106184",
+    "category": "abstract",
+    "category_name_en": "Abstract",
+    "category_name_ja": "抽象画",
+    "title_en": "Torn Textures & Color: Dynamic Collage",
+    "title_ja": "破れたテクスチャとカラフルなコラージュ",
+    "description_en": "A vibrant, dynamic collage of torn textures, colorful brush strokes, and metallic gold paint splatters creates a mesmerizing and energetic wallpaper. Immerse yourself in the abstract world of this creative art piece.",
+    "description_ja": "鮮やかな、動的なコラージュは、破れたテクスチャ、カラフルなブラシストローク、そして金属的なゴールドペイントの飛沫が織りなす、魅惑的で活気ある壁紙を作成します。この抽象的な作品の世界に浸ることは、魅力的でエネルギッシュな壁紙を作成できます。",
+    "prompt": "[Colab Stable Diffusion] A masterpiece, 8k highly detailed, cinematic, dynamic abstract artwork, vibrant color palette, torn textures, metallic gold paint splatters, colorful brush strokes, 3D digital render, octane render, swirling abstract, energetic, high fidelity textures, abstract art wallpaper, immersive, explosion of color, abstract expressionism, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 2928858",
+    "filename": "wallpaper_1798106184.jpg",
+    "date": "2026-12-24 09:57:22",
+    "timestamp": 1798106184,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798074876",
     "category": "space",
     "category_name_en": "Space",
