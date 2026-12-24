@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798136699",
+    "category": "cyberpunk",
+    "category_name_en": "Cyberpunk",
+    "category_name_ja": "サイバーパンク",
+    "title_en": "Neon City Train",
+    "title_ja": "ネオン都市列車",
+    "description_en": "A futuristic train speeds through a neon-lit cyberpunk city canyon, capturing the urban energy and drama of a dystopian future.  Prepare for a breathtaking glimpse of cybernetic brilliance and neon-soaked reality.",
+    "description_ja": "未来的な都市の谷間を走る列車が、ネオンの光を浴びて疾走する様子を描いています。都市のエネルギーとドラマを感じさせるサイバーパンクの未来の世界を体験してください。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, cinematic, 8k, masterpiece, Stable Diffusion image of a futuristic train speeding through a neon-lit cyberpunk city canyon in a volumetric fog. Realistic textures, dramatic contrast, and a Blade Runner-esque aesthetic. Rendered in Unreal Engine 5, the scene features a moody and gritty cyberpunk feel., masterpiece, highly detailed, atmosphere: neon reflections, seed: 1194126",
+    "filename": "wallpaper_1798136699.jpg",
+    "date": "2026-12-24 18:26:10",
+    "timestamp": 1798136699,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798106184",
     "category": "abstract",
     "category_name_en": "Abstract",
