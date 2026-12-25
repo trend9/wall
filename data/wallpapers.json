@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798223142",
+    "category": "minimalist",
+    "category_name_en": "Minimalist",
+    "category_name_ja": "ミニマリスト",
+    "title_en": "Cinematic Minimalist",
+    "title_ja": "映画のようなミニマリスト",
+    "description_en": "A high-quality, breathtaking minimalist wallpaper depicting a single green leaf with a single water droplet on a clean, soft beige background. Generated with state-of-the-art AI.",
+    "description_ja": "クリーンで柔らかなベージュ of 背景に、一滴の水滴がついた一枚の緑の葉を描いた、高品質で息をのむようなミニマリストの壁紙画像。最先端のAIによって生成されました。",
+    "prompt": "[Colab Stable Diffusion] a single green leaf with a single water droplet on a clean, soft beige background, clean minimalist design, flat colors, subtle textures, elegant composition, modern aesthetic, zen, 8k resolution, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 5190659",
+    "filename": "wallpaper_1798223142.jpg",
+    "date": "2026-12-25 18:26:22",
+    "timestamp": 1798223142,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798192688",
     "category": "anime",
     "category_name_en": "Anime",
