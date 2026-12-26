@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798320563",
+    "category": "nature",
+    "category_name_en": "Nature",
+    "category_name_ja": "自然",
+    "title_en": "Majestic Peak Reflections",
+    "title_ja": "雄大な雪山が映る澄み切った湖",
+    "description_en": "Witness the breathtaking beauty of majestic snow-capped mountain peaks reflected perfectly in a crystal-clear alpine lake. Experience the ethereal atmosphere with this masterpiece.",
+    "description_ja": "雄大な雪山が映る澄み切った湖を見ましょう。この作品は、湖の透明さと山岳の美しさが、幻想的な雰囲気を醸し出します。",
+    "prompt": "[Colab Stable Diffusion] A majestic snow-capped mountain peak reflecting perfectly in a crystal-clear alpine lake, magical realism art style, ethereal atmosphere, vivid colors, cinematic depth of field, masterpiece, 8k, highly detailed, cinematic, ultra realistic, masterpiece, highly detailed, atmosphere: ethereal soft light, seed: 6327443",
+    "filename": "wallpaper_1798320563.jpg",
+    "date": "2026-12-26 21:30:32",
+    "timestamp": 1798320563,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798306007",
     "category": "cyberpunk",
     "category_name_en": "Cyberpunk",
