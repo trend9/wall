@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798246751",
+    "category": "space",
+    "category_name_en": "Space",
+    "category_name_ja": "宇宙",
+    "title_en": "Cosmic Serenity",
+    "title_ja": "宇宙の静寂",
+    "description_en": "An astronaut floats peacefully in deep space surrounded by vibrant galaxies and colorful dust, capturing the serene beauty of the cosmos.",
+    "description_ja": "深宇宙に漂う宇宙飛行士は、輝かしい銀河とカラフルな塵に囲まれ、静寂を漂う。宇宙の静寂を表現した画像です。",
+    "prompt": "[Colab Stable Diffusion] A masterpiece, 8k, highly detailed, cinematic, an astronaut floating peacefully in deep space, surrounded by vibrant galaxies and colorful dust, unreal engine 5 render, deep contrast, cosmic dust, interstellar space, serene atmosphere, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 82070",
+    "filename": "wallpaper_1798246751.jpg",
+    "date": "2026-12-26 01:00:04",
+    "timestamp": 1798246751,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798223142",
     "category": "minimalist",
     "category_name_en": "Minimalist",
