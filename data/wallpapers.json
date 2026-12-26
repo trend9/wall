@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798277463",
+    "category": "abstract",
+    "category_name_en": "Abstract",
+    "category_name_ja": "抽象画",
+    "title_en": "Looping Glass Ribbons: A Gradient Dream",
+    "title_ja": "ループするガラスリボン：グラデーションの夢",
+    "description_en": "A mesmerising 3D rendering of looping glass ribbons reflecting a vibrant gradient background. This abstract art piece will captivate your senses with its swirling colours and dynamic form.",
+    "description_ja": "幻想的な3Dレンダリングで、ループするガラスリボンがグラデーションの背景を反射している。この抽象的なアートは、渦巻く色と動的な形により、あなたの感覚を魅了する。",
+    "prompt": "[Colab Stable Diffusion] A masterpiece 8k highly detailed 3D digital render of looping glass ribbons reflecting a colorful gradient background, cinematic lighting, swirling colours, vibrant energy, intricate textures, octane render, smooth and high fidelity, artistic, abstract, modern art, dreamlike, ethereal, vibrant, dynamic, 8k, highly detailed, masterpiece., masterpiece, highly detailed, atmosphere: neon reflections, seed: 6562242",
+    "filename": "wallpaper_1798277463.jpg",
+    "date": "2026-12-26 09:31:49",
+    "timestamp": 1798277463,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798246751",
     "category": "space",
     "category_name_en": "Space",
