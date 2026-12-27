@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798399815",
+    "category": "space",
+    "category_name_en": "Space",
+    "category_name_ja": "宇宙",
+    "title_en": "Cosmic Nebula Symphony",
+    "title_ja": "宇宙星雲の楽章",
+    "description_en": "Immerse yourself in the stunning beauty of a vibrant cosmic nebula, where violet, blue and gold dust clouds swirl and form magnificent stars. Experience the awe-inspiring wonder of space.",
+    "description_ja": "宇宙の壮大な星雲に身を委ね、鮮やかなバイオレット、ブルー、ゴールドの塵が輝き、星が形成される様子を堪能してください。宇宙の神秘的な魅力を感じてください。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, cinematic rendering of a vibrant cosmic nebula, with a stunning blend of violet, blue, and gold dust clouds swirling, forming stars. Inspired by Hubble telescope style, the scene features epic space exploration art and epic lighting, capturing a masterpiece with 8k resolution.  Include the atmosphere of cosmic wonder, with a focus on realism and photorealism.  Keywords: epic, masterpiece, 8k, highly detailed, cinematic, Hubble, cosmic, nebula, stellar, space exploration,  realistic, photorealistic, awe-inspiring, nebula art, space art,  science fiction, fantasy,  astronomy, masterpiece, highly detailed, atmosphere: ethereal soft light, seed: 5554911",
+    "filename": "wallpaper_1798399815.jpg",
+    "date": "2026-12-27 19:31:05",
+    "timestamp": 1798399815,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798375615",
     "category": "minimalist",
     "category_name_en": "Minimalist",
