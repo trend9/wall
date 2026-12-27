@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798346413",
+    "category": "anime",
+    "category_name_en": "Anime",
+    "category_name_ja": "アニメ",
+    "title_en": "Neon City Dreams",
+    "title_ja": "未来のアニメ都市",
+    "description_en": "Explore the breathtaking beauty of a futuristic anime city, blending sleek modern streets with vibrant green foliage. Experience a sense of wonder and awe in this ethereal cityscape, rendered in a vibrant style.",
+    "description_ja": "未来のアニメ都市で、洗練されたモダンな通りと緑の樹木が融合した美しい風景を体験。エtherealな雰囲気で、鮮やかな色彩で描かれたこの街の美しさに感動を味わってください。",
+    "prompt": "[Colab Stable Diffusion] A breathtaking cityscape in a makoto shinkai style anime aesthetic, with clean modern streets, lush green foliage, and shimmering monorail tracks.  Render in vibrant colors with ethereal sky details, lens flare, and high-quality digital art.  The scene should be highly detailed and masterpiece quality, 8k resolution, cinematic lighting, and soft wind blowing. Tags: masterpiece, 8k, highly detailed, cinematic, anime, makoto shinkai, digital art, vibrant colors, ethereal sky, lens flare, city lights, wind, green foliage, futuristic, modern, urban, anime city, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 5064591",
+    "filename": "wallpaper_1798346413.jpg",
+    "date": "2026-12-27 04:41:18",
+    "timestamp": 1798346413,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798320563",
     "category": "nature",
     "category_name_en": "Nature",
