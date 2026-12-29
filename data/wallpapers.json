@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798585942",
+    "category": "space",
+    "category_name_en": "Space",
+    "category_name_ja": "宇宙",
+    "title_en": "Future Station Orbiting Earth",
+    "title_ja": "未来的な宇宙ステーションが地球を周回",
+    "description_en": "Explore the wonders of space with this breathtaking image of a futuristic space station orbiting a vibrant Earth-like planet.  The intricate details and cinematic lighting bring the scene to life.",
+    "description_ja": "壮大な宇宙の風景を体感できる、未来的な宇宙ステーションが地球を周回する画像。緻密な描写と cinematic 照明により、まるで映画のシーンのよう",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, masterpiece 8k Stable Diffusion image, of a futuristic space station orbiting a beautiful green and blue Earth-like planet, in the style of Hubble telescope, with epic space exploration art, cinematic lighting, and a photorealistic quality.  Focus on the intricate details of the station, the planet's atmosphere, and the cosmos behind it.  Add a sense of wonder and awe to the scene. , masterpiece, highly detailed, atmosphere: neon reflections, seed: 2514345",
+    "filename": "wallpaper_1798585942.jpg",
+    "date": "2026-12-29 23:13:33",
+    "timestamp": 1798585942,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798563628",
     "category": "minimalist",
     "category_name_en": "Minimalist",
