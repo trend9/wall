@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798524539",
+    "category": "anime",
+    "category_name_en": "Anime",
+    "category_name_ja": "アニメ",
+    "title_en": "Sunset Steampunk Airship Over Cloud Sea",
+    "title_ja": "夕暮れ時の雲海に浮かぶ、インダストリアルスチームパンクの飛行船",
+    "description_en": "Discover a breathtaking sunset scene with an industrial retro-futuristic steampunk airship soaring above a sea of clouds. This captivating wallpaper evokes a nostalgic and beautiful ambiance.",
+    "description_ja": "夕暮れの雲海に、インダストリアルでレトロフューチャーなスチームパンクの飛行船が浮かぶ。懐かしさと美しい雰囲気を味わえる、素晴らしい壁紙です。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, cinematic, 8k masterpiece illustration of an industrial steampunk airship, flying over a sea of clouds, in a sunset sky. Studio Ghibli-style art with vibrant warm colors, soft lighting, and highly detailed features. Focus on the airship's intricate details, the clouds' textures, and the atmospheric glow. Tags: #studioghibli, #anime, #steampunk, #highdetailed, #cinematic, #masterpiece, #wallpaper, #desktopwallpaper, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 5206323",
+    "filename": "wallpaper_1798524539.jpg",
+    "date": "2026-12-29 06:09:59",
+    "timestamp": 1798524539,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798495438",
     "category": "nature",
     "category_name_en": "Nature",
