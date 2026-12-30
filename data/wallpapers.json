@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798607669",
+    "category": "abstract",
+    "category_name_en": "Abstract",
+    "category_name_ja": "抽象画",
+    "title_en": "Glass Ribbon Reflection",
+    "title_ja": "ガラスリボン反射",
+    "description_en": "This mesmerizing 3D render showcases looping glass ribbons reflecting a vibrant color gradient background, creating a captivating abstract art piece that evokes a sense of depth and movement.",
+    "description_ja": "この魅惑的な3Dレンダリングは、ループするガラスリボンが鮮やかなグラデーションの背景を反射している様子が描かれています。深い表現と躍動感が漂う抽象的なアート作品は、独特な雰囲気を表現しています。",
+    "prompt": "[Colab Stable Diffusion] A mesmerizing 3D render of looping glass ribbons, flowing in a dynamic 3D space, reflecting a vibrant gradient background of swirling blues, purples, and pinks. Masterpiece, 8k, highly detailed, cinematic, 8k resolution, octane render, artstation quality, vibrant color palette, abstract art, depth of field, low angle, dramatic lighting, high fidelity textures, masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 807349",
+    "filename": "wallpaper_1798607669.jpg",
+    "date": "2026-12-30 05:15:08",
+    "timestamp": 1798607669,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798585942",
     "category": "space",
     "category_name_en": "Space",
