@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798664824",
+    "category": "nature",
+    "category_name_en": "Nature",
+    "category_name_ja": "自然",
+    "title_en": "Sunrise Mist: A Serene Pine Forest",
+    "title_ja": "静寂の霧深い松林、日の出に溶け込む金色の光",
+    "description_en": "Witness a tranquil misty pine forest bathed in the soft golden light of sunrise, as the world emerges from slumber. This ethereal scene captures a sense of peace and wonder.",
+    "description_ja": "静寂の霧深い松林に、日の出に溶け込む金色の光が差し込む。この幻想的な風景は、平和と神秘の感覚を表現している。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed 8k masterpiece of a serene misty pine forest at sunrise, with soft golden light rays filtering through the trees.  Magical realism, ethereal atmosphere, vivid colors. Cinematic depth of field, focus on the pine forest, bokeh effect.  Light source: golden rays of sunlight, soft morning light. Masterpiece, highly detailed, cinematic, 8k, 4K, photorealistic, natural light, bokeh, masterpiece, highly detailed, atmosphere: dramatic glow, seed: 2282231",
+    "filename": "wallpaper_1798664824.jpg",
+    "date": "2026-12-30 21:08:03",
+    "timestamp": 1798664824,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798638432",
     "category": "cyberpunk",
     "category_name_en": "Cyberpunk",
