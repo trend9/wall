@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798725609",
+    "category": "minimalist",
+    "category_name_en": "Minimalist",
+    "category_name_ja": "ミニマリスト",
+    "title_en": "Clean Concrete Wall Shadows",
+    "title_ja": "クリーンなコンクリート壁にヤシの葉の影",
+    "description_en": "Enjoy a serene and minimalist desktop wallpaper featuring a clean concrete wall with elegant shadows of palm leaves cast by the afternoon sun. This digital art evokes a peaceful and modern aesthetic.",
+    "description_ja": "午後の太陽によって投げかけられたヤシの葉のエレガントな影があるクリーンなコンクリート壁をデスクトップに飾る。このデジタルアートは穏やかな印象とモダンなデザインを表現している。",
+    "prompt": "[Colab Stable Diffusion] A clean concrete wall with elegant shadows of palm leaves cast by the afternoon sun, highly detailed and cinematic, 8k resolution, masterpiece, flat colors, subtle textures, modern aesthetic, zen, peaceful, minimal, masterpiece, highly detailed, atmosphere: dramatic glow, seed: 7682034",
+    "filename": "wallpaper_1798725609.jpg",
+    "date": "2026-12-31 14:00:47",
+    "timestamp": 1798725609,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798694274",
     "category": "anime",
     "category_name_en": "Anime",
