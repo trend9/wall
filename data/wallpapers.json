@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798839521",
+    "category": "nature",
+    "category_name_en": "Nature",
+    "category_name_ja": "自然",
+    "title_en": "Peaceful Cherry Blossom Path",
+    "title_ja": "静かな桜並木",
+    "description_en": "A tranquil cherry blossom path with petals gently drifting in the spring breeze, offering a serene moment of beauty.",
+    "description_ja": "春の風と花びらが優しく舞い、満開の静かな桜並木を表現した穏やかな風景。",
+    "prompt": "[Colab Stable Diffusion] A breathtaking, highly detailed, cinematic 8k masterpiece, National Geographic style, photorealistic depiction of a peaceful cherry blossom path in full bloom. The path winds through gently swaying cherry trees, with delicate petals floating on the breeze, illuminating the scene with soft spring light. Emphasize the lush greenery, soft focus, and a sense of serene beauty., masterpiece, highly detailed, atmosphere: cinematic lighting, seed: 657132",
+    "filename": "wallpaper_1798839521.jpg",
+    "date": "2027-01-01 21:39:36",
+    "timestamp": 1798839521,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798814282",
     "category": "cyberpunk",
     "category_name_en": "Cyberpunk",
