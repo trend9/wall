@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798814282",
+    "category": "cyberpunk",
+    "category_name_en": "Cyberpunk",
+    "category_name_ja": "サイバーパンク",
+    "title_en": "Cyberpunk Hacker Den",
+    "title_ja": "サイバーパンクハッカーの隠れ家",
+    "description_en": "Immerse yourself in a futuristic cyberpunk hacker den with glowing holographic screens. Experience the neon glow and wet reflections in this high-tech scene.",
+    "description_ja": "未来的なサイバーパンクのハッカーの隠れ家が、光るホログラフィック画面とネオンの光であなたを魅了します。まるで映画のようなリアルな風景に浸りましょう。",
+    "prompt": "[Colab Stable Diffusion] Masterpiece, 8k, highly detailed, cinematic, cyberpunk hacker den, multiple glowing holographic screens, futuristic, synthwave aesthetic, neon glow, wet reflections, octane render, dark and gritty atmosphere, cyberpunk city lights, high-resolution, realistic, intricate details, digital art, stunning visuals, masterpiece, highly detailed, atmosphere: neon reflections, seed: 8125525",
+    "filename": "wallpaper_1798814282.jpg",
+    "date": "2027-01-01 14:38:45",
+    "timestamp": 1798814282,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798782073",
     "category": "abstract",
     "category_name_en": "Abstract",
