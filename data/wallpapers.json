@@ -1,5 +1,21 @@
 [
   {
+    "id": "wp_1798895403",
+    "category": "minimalist",
+    "category_name_en": "Minimalist",
+    "category_name_ja": "ミニマリスト",
+    "title_en": "Green Leaf Dewdrop Minimalist Wallpaper",
+    "title_ja": "緑の葉の水滴Minimalist壁紙",
+    "description_en": "This minimalist wallpaper features a single green leaf with a water droplet, creating a serene and simplistic beauty.  A clean, soft beige background enhances the elegant visual.",
+    "description_ja": "このミニマリストの壁紙は、一枚の緑の葉と水滴が、穏やかでシンプルながらも美しい静寂を生み出す。清々しいソフトベージュの背景が、洗練された視覚を演出しています。",
+    "prompt": "[Colab Stable Diffusion] A highly detailed, cinematic 8k artwork in the style of Nordic minimalism featuring a single green leaf with a single water droplet on a clean, soft beige background.  Soft, diffused lighting with subtle shadows creates a serene atmosphere.  Emphasis on natural textures, clean lines, and minimalist beauty.  Masterpiece, 8k, highly detailed, cinematic, trending on artstation, masterpiece, highly detailed, atmosphere: neon reflections, seed: 4744779",
+    "filename": "wallpaper_1798895403.jpg",
+    "date": "2027-01-02 13:11:15",
+    "timestamp": 1798895403,
+    "downloads": 0,
+    "likes": 0
+  },
+  {
     "id": "wp_1798866241",
     "category": "anime",
     "category_name_en": "Anime",
